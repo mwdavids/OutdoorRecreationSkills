@@ -5,9 +5,9 @@ Custom GitHub Copilot / Claude skills for Pacific Northwest outdoor recreation p
 ## Skills
 
 ### [cascade-mountain-weather](skills/cascade-mountain-weather/SKILL.md)
-Analyzes mountain weather forecasts for the Washington Cascade Mountains and recommends outdoor activities based on conditions. Fetches live data from NWS, NWAC, WSDOT, UW WRF, and USGS to *produce opinionated weekend briefings ranked by activity* (peak bagging, ski mountaineering, backcountry skiing, trail running, rock climbing, whitewater rafting).
+Analyzes mountain weather forecasts for the Washington Cascade Mountains and recommends outdoor activities based on conditions. Fetches live data from NWS, NWAC, WSDOT, UW WRF, and USGS to *produce opinionated weekend briefings ranked by activity* (peak bagging, ski mountaineering, backcountry skiing, rock climbing, whitewater rafting, plus seasonal lift-served resort skiing). Trail running remains an unranked baseline. Also handles standalone resort comparisons across Washington, Oregon, Idaho and British Columbia using [resort-skiing.md](skills/cascade-mountain-weather/references/resort-skiing.md), without forcing a full range-wide brief.
 
-**Triggers:** mountain weather, weekend plans, what to do outdoors, trip planning for the Cascades, NWAC, avalanche forecast, "what should I do this weekend"
+**Triggers:** mountain weather, weekend plans, what to do outdoors, trip planning for the Cascades, NWAC, avalanche forecast, "what should I do this weekend", "compare Crystal and Bachelor for Sunday", resort ski conditions
 
 ### [trip-briefing](skills/trip-briefing/SKILL.md)
 Generates peak-specific mountain trip briefings by gathering trip details and fetching live weather, snowpack (SNOTEL), avalanche, drive time, and trip report data. Produces a concise, actionable one-page briefing for an experienced mountaineer.
@@ -41,6 +41,16 @@ cp -r skills/bulger-knowledge ~/.agents/skills/
 cp -r skills/packing-list ~/.agents/skills/
 ```
 
+These are copies, not automatic updates from Git. Before refreshing an existing
+installation, compare it with the source and preserve local changes; the copy
+commands are not a conflict-aware upgrade mechanism. Merge/pull alone does not
+activate changes in an installed copy. Resort guidance is part of
+`cascade-mountain-weather/references/resort-skiing.md`, not a separate skill.
+Private automation callers can request: "Use cascade-mountain-weather and its
+resort-skiing reference for seasonal resort ranking; use targeted resort mode
+for named resort/date comparisons." Keep personal pass details and publication
+rules in the private caller, not in this repository.
+
 ## Home Base
 
 North Bend, WA — all drive times and weather defaults are calibrated from here.
@@ -58,6 +68,8 @@ North Bend, WA — all drive times and weather defaults are calibrated from here
 - *"Is there a weather window for a big Bulger peak this weekend? I'd prefer something I haven't climbed yet."*
 - *"Compare conditions for Gardner vs Remmel this weekend — which is the better day trip?"*
 - *"What's the avalanche forecast look like for the Stevens Pass zone? I'm thinking about backcountry skiing."*
+- *"Compare Crystal and Bachelor for Sunday."*
+- *"Compare resort skiing options within eight hours of North Bend this weekend, including Oregon, Idaho and BC. Verify operations and current pass terms; flag unknown eligibility."*
 
 ### Peak Tracking & Data
 - *"Which unclimbed Bulgers are accessible right now given current road closures?"*

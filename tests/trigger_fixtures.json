@@ -23,6 +23,10 @@
     { "id": 17, "expected_skill": "packing-list",             "prompt": "What should I bring for a 3-day backpacking trip in the Enchantments in August?" },
     { "id": 18, "expected_skill": "packing-list",             "prompt": "Make me an ultralight winter day hike kit for Snow Lake." },
     { "id": 19, "expected_skill": "packing-list",             "prompt": "Gear list for rafting the Wenatchee with 4 people." },
-    { "id": 20, "expected_skill": "packing-list",             "prompt": "What load-out do I need for a snow camping trip?" }
+    { "id": 20, "expected_skill": "packing-list",             "prompt": "What load-out do I need for a snow camping trip?" },
+    { "id": 21, "expected_skill": "cascade-mountain-weather", "prompt": "Compare Crystal and Bachelor for Sunday." },
+    { "id": 22, "expected_skill": "cascade-mountain-weather", "prompt": "Is Schweitzer or RED Mountain better for resort skiing this weekend?" },
+    { "id": 23, "expected_skill": "cascade-mountain-weather", "prompt": "What are lift-served ski conditions at Sun Peaks and SilverStar?" },
+    { "id": 24, "expected_skill": "cascade-mountain-weather", "prompt": "Will Summit at Snoqualmie have usable resort terrain Saturday?" }
   ]
 }

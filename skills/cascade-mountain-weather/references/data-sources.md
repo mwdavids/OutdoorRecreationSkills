@@ -2,7 +2,13 @@
 
 URLs and selection notes for the live data behind a Cascade weekend briefing. Fetch in parallel.
 
-## NWS Point Forecasts — fetch all 8 (zones diverge significantly)
+For resort-only questions, use the targeted source procedure in
+[resort-skiing.md](resort-skiing.md#fetch-evidence-relevant-to-the-question):
+official snow/operations reports, resort-elevation forecasts, current pass terms,
+and relevant US/Canadian road authorities. Do not require eight Cascade points
+for an Oregon, Idaho or BC resort comparison.
+
+## NWS Point Forecasts — fetch all 8 for a full weekend overview (zones diverge significantly)
 
 Forecasts are tied to the grid-point elevation. Always note the elevation when interpreting summit temps; standard lapse rate ≈ **3.5 °F per 1,000 ft** of gain.
 
