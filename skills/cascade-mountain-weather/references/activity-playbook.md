@@ -13,6 +13,12 @@ For trip-specific gear thinking, see the trip-briefing skill's [trip-style-playb
 5. **Rock climbing**
 6. **Whitewater rafting** — least frequent
 
+**Seasonal addition: lift-served resort skiing.** Follow [resort-skiing.md](resort-skiing.md)
+when actual or announced operations make it relevant. Rank it on conditions and
+feasibility without changing the existing activities' relative priorities.
+Trail running stays out of the ranked table. Resort-only questions use that
+reference directly, not the full activity walk-through.
+
 ## 1. Peak bagging — highest priority
 
 - **Want it most** — if a high-pressure window opens with light wind and good vis, recommend a Bulger over everything else. Multi-day windows = high value for remote peaks with long approaches.

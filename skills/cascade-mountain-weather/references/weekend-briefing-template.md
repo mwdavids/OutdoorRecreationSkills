@@ -2,6 +2,13 @@
 
 Render exactly this structure. Omit sections that don't apply (e.g., no "Regional Notes" if conditions are uniform).
 
+This is the full weekend format, not a requirement for standalone resort answers;
+those use [resort-skiing.md](resort-skiing.md#focused-answer-and-weekend-integration).
+During actual/announced ski operations, add resort skiing to the ranked activities
+using that reference. Keep trail running unranked. Compare Saturday/Sunday resort
+windows when relevant, including operations, admission uncertainty and road gates.
+For published briefs, apply the reference's public/private split before rendering.
+
 ```markdown
 ## Weekend Weather Briefing — [Date Range]
 
@@ -54,6 +61,11 @@ Acknowledge honestly — don't force a marginal outdoor recommendation.]
 - **GO** = conditions align with the activity's needs; recommended.
 - **MARGINAL** = workable but compromised (powder gone wet, ridgeline wind borderline, single dry day for Index, etc.). Caller decides.
 - **NO** = hard no (NWAC High/Extreme for BC ski, summit winds >50 mph for alpine, road closed below objective, lightning forecast on exposed rock).
+
+For lift-served resorts, apply [the resort gates](resort-skiing.md#verdict-and-safety-gates)
+instead of mechanically applying backcountry danger or alpine summit-wind
+cutoffs. Closed/inaccessible is NO; uncertain operations/access is prominently
+conditional, not confident GO.
 
 ## Voice
 

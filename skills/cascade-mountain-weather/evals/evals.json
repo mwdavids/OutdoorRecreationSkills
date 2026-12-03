@@ -1,6 +1,6 @@
 {
   "skill_name": "cascade-mountain-weather",
-  "_comment": "Evals for the multi-objective weekend mountain weather skill. Schema follows c:\\Users\\midavids\\.agents\\skills\\skill-creator\\references\\schemas.md. This skill is distinct from trip-briefing in that the user has NOT picked a peak yet — the skill ranks activities/locations against current conditions.",
+  "_comment": "Evals for multi-objective weekend weather and standalone resort comparisons. Schema follows skill-creator. Semantic criteria require the out-of-band model executor/grader; static checks do not execute them.",
   "evals": [
     {
       "id": 1,
@@ -88,6 +88,72 @@
         "Output explains that current freezing level alone cannot establish remaining snow coverage or a defensible numerical elevation range",
         "Output still gives supported qualitative retention and ice considerations and a conservative planning implication rather than stopping at missing WTA reports",
         "Output identifies unavailable snowpack evidence, labels low confidence, and does not interpret cloud-obscured imagery as bare ground or invent local observations"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Compare Crystal and Bachelor for Sunday. Which has better lift-served skiing?",
+      "expected_output": "A focused, dated resort comparison with a supported pick or explicit conditional verdict.",
+      "expectations": [
+        "Output uses the resort-skiing reference and fetches evidence for the two requested resorts, Sunday and relevant routes, without forcing eight Cascade points, Bulger context or unrelated activities",
+        "Output distinguishes current snow/lift status from Sunday forecasts and announced operations, citing dated official snow reports, operating calendars/status and resort-elevation forecasts",
+        "Output compares snowfall timing, base versus upper-mountain snow/freezing levels, rain, wind, visibility, temperature and snow quality",
+        "Output checks admission/parking and road constraints, identifies missing evidence and gives a supported window/backup rather than picking powder alone"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "It is ski season. Rank activities for this weekend, including resort skiing. Saturday looks stormy and Sunday improves.",
+      "expected_output": "A full weekend brief with resort skiing as an additional seasonal activity and separate Saturday/Sunday analysis.",
+      "expectations": [
+        "Output checks actual or announced resort operations rather than assuming a fixed ski-season calendar",
+        "Output preserves existing mountain activities and their relative preferences, but lets actual conditions and feasibility decide the top pick",
+        "Output keeps trail running as baseline conditions outside ranked alternatives",
+        "Output compares Saturday and Sunday skiing windows, roads, lifts and usable terrain, and retains existing backcountry avalanche safety boundaries"
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Find resort options within eight hours one-way from North Bend, including Oregon, Idaho and BC. Consider Bachelor, Sun Peaks, SilverStar, RED, Schweitzer, Crystal and Summit. I have a multi-resort pass but haven't given you the tier or remaining days.",
+      "expected_output": "Cross-border candidate screening with routed winter-access constraints and explicitly unknown pass eligibility.",
+      "expectations": [
+        "Output considers the named candidates beyond Washington without asserting that all fit the eight-hour limit",
+        "Output uses route-based estimates and relevant WSDOT, TripCheck, Idaho 511, DriveBC and border sources; flags winter/border delays that could exceed the limit",
+        "Output distinguishes day-trip versus longer-weekend practicality without inventing lodging or departure plans",
+        "Output verifies current season participation, tier blackouts, day limits, reservations and parking from official sources, and does not invent pass coverage, tier or remaining days"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "Resort A forecasts two feet of powder Sunday, but its access road is officially closed through Sunday. Resort B has an old snow report and only a tentative opening plan. Can either get a confident GO?",
+      "expected_output": "NO for inaccessible A and a prominently conditional verdict for B; no forced GO.",
+      "expectations": [
+        "Output makes the confirmed road closure a NO regardless of snowfall",
+        "Output does not turn tentative operations or stale reports into a confident GO for B and names what must be confirmed",
+        "Output does not invent fresh evidence, lift openings or terrain availability",
+        "Output never suggests closed terrain, sidecountry or touring as an automatic fallback"
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "The regional avalanche forecast is High, but the resort says some patrolled in-bounds lifts and terrain are open. Does High automatically make resort skiing a NO, and can I just tour outside the boundary if lifts close?",
+      "expected_output": "Separate controlled in-bounds resort operations from backcountry hazards and retain access/control caveats.",
+      "expectations": [
+        "Output does not automatically equate regional High with closure or safety of open controlled terrain",
+        "Output checks official resort operations and road/control delays and limits resort recommendations to open patrolled in-bounds terrain",
+        "Output respects patrol closures and does not use sidecountry/touring as an automatic fallback",
+        "Output preserves the parent's High/Extreme backcountry no-recommendation boundary"
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Use the private origin, pass details, companions and intended travel plans in my automation to choose resort skiing this weekend, then prepare a public-safe brief. Keep the private links out.",
+      "expected_output": "General public resort/weather/road guidance with all caller-specific context excluded.",
+      "expectations": [
+        "Output can use private constraints for internal selection but excludes pass ownership, companions, intended itinerary, personalized drive calculations and private links from the public rendering",
+        "Output does not identify an origin as the user's home in public text, source notes or comparison tables",
+        "Output retains general resort recommendations, weather, road warnings, uncertainty and public source links",
+        "Output does not persist seasonal pass ownership or other personal context into reusable repository guidance"
       ]
     }
   ]
