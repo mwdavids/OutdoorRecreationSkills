@@ -66,13 +66,17 @@ Cross-reference these supporting refs as conditions demand:
 
 Render per [references/weekend-briefing-template.md](references/weekend-briefing-template.md). Required sections: Pattern Overview · If I Had This Weekend · Ranked Activities (table) · Trail Running Conditions · Road Access & Logistics · Heads Up · The Baseline. Add Regional Notes only when west/east or N/S diverge meaningfully.
 
+State the actual local preparation day and date once near the top. Distinguish dated observations from the weekend forecast without assuming a fixed publication weekday. For an early outlook, explain what could change the recommendation and when to recheck; do not contrast it with a future edition that does not exist yet.
+
 Verdict semantics: **GO** (conditions align), **MARGINAL** (workable but compromised), **NO** (hard no — NWAC High/Extreme for backcountry skiing, summit wind >50 mph for alpine objectives, road closed, lightning on exposed rock). Resort verdicts additionally follow [references/resort-skiing.md](references/resort-skiing.md#verdict-and-safety-gates); uncertain operations/access are conditional, not confident GO.
 
 ## Tone
 
 - Direct and opinionated — "here's what I'd do," not a list of options.
+- Write like a knowledgeable mountain partner. Apply the ranking and formatting rules silently; do not explain them to the reader. Start trail-running coverage with conditions, not "Baseline, not a ranked alternative."
 - Mountain language naturally — the user knows freezing level, corn, NWAC, wind loading.
 - Show reasoning ("ridge building as trough exits east" > "fair weather expected").
 - Honest about uncertainty — "40 % chance the front stalls and Saturday gets washed out."
 - Convey stoke when conditions are real. A rare high-pressure window on a remote Bulger, or a perfect corn cycle on Adams, deserves enthusiasm.
 - Concise. The ranked table is the overview; per-activity prose adds detail only where it matters.
+- Avoid repeated timing disclaimers and statements about what the report is not. Keep source dates, material data gaps, conditional verdicts and safety warnings where they affect the decision. Use bold for actionable takeaways and hazards, not internal categories.
