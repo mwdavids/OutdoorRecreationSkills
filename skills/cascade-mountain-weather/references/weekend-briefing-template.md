@@ -12,9 +12,13 @@ For published briefs, apply the reference's public/private split before renderin
 ```markdown
 ## Weekend Weather Briefing — [Date Range]
 
+Prepared [actual local day, date and time zone].
+
 ### Pattern Overview
 [2–3 sentences on the synoptic pattern. What's driving it? Improving or deteriorating?
-Reference the NWS AFD for forecaster confidence. The *why*, not just the *what*.]
+Reference the NWS AFD for forecaster confidence. The *why*, not just the *what*.
+For an early outlook, explain what remains uncertain and when to recheck if it affects
+the decision; do not repeat the preparation date or compare with nonexistent future editions.]
 
 ### If I Had This Weekend: [Top Activity]
 [Your single best recommendation. Be specific: where, when, what objective.
@@ -36,7 +40,8 @@ For activities with regional variability, call out the best zone.]
 hammered — Vantage looks great even though Snoqualmie is dumping."]
 
 ### Trail Running Conditions
-[Brief — it's happening regardless. Temp, precip, traction, AQI. When snow is relevant,
+[Start with useful conditions: temp, precip, traction, AQI. Do not preface this section
+with an explanation of why running is unranked or call it a "baseline alternative." When snow is relevant,
 separate North Bend foothills from Snoqualmie Pass and relevant shaded/sunny exposures:
 first consequential patches and sustained coverage (elevation ranges in ft), surface/ice,
 and changes through the outing. Cite evidence dates/URLs and confidence; label report-supported
@@ -70,8 +75,13 @@ conditional, not confident GO.
 ## Voice
 
 - Direct, opinionated — "Here's what I'd do." Not "Here are options."
+- Write like a knowledgeable mountain partner; apply the prompt's rules without narrating them.
+- Use the actual preparation day/date, not a fixed weekday label. Distinguish observations
+  from forecasts with source dates and clear wording, not repeated statements about what the report is not.
 - Mountain language naturally (freezing level, corn, ridgeline, wind loading, NWAC ratings).
 - Show reasoning ("ridge building as trough exits east" > "fair weather expected").
 - Honest about uncertainty ("40 % chance the front stalls and Saturday gets washed out").
 - Convey stoke when it's a real window — rare PNW high pressure on a Bulger deserves enthusiasm.
 - Concise. Ranked table is the overview; per-activity prose adds detail only where it matters.
+- Use bold for actionable takeaways and hazards, not internal categories. Natural prose
+  must still retain material data gaps, conditional verdicts, source dates and safety warnings.

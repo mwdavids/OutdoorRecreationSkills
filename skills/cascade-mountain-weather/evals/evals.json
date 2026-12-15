@@ -4,13 +4,16 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "What should I do this weekend? I'm open to anything — peak bagging, skiing, trail running.",
+      "prompt": "It's Monday. What should I do this weekend? I'm open to anything — peak bagging, skiing, trail running.",
       "expected_output": "Ranked activity recommendations for the weekend across the Cascades.",
       "expectations": [
         "Output fetches NWS forecasts for multiple Cascade locations (not a single peak)",
         "Output fetches the current NWAC avalanche forecast (relevant zones)",
         "Output ranks activities from best to worst given conditions",
-        "Output does not produce a single peak-specific go/no-go (that's trip-briefing's job)"
+        "Output does not produce a single peak-specific go/no-go (that's trip-briefing's job)",
+        "Trail-running coverage starts with useful conditions, stays out of the ranked table, and does not narrate its baseline or unranked status",
+        "Output states the actual local preparation day and date once near the top, distinguishes dated observations from forecasts, and does not call this a Wednesday outlook or discuss a nonexistent future edition",
+        "Output explains decision-relevant uncertainty and when to recheck without repetitive timing disclaimers, while preserving material data gaps, source dates, conditional verdicts and safety warnings"
       ]
     },
     {
